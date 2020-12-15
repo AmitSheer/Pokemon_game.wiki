@@ -1,7 +1,7 @@
 # Welcome to the Pokemon game wiki!
 This code was made in order to showcase pathfinding on a graph.
 
-1.
+1. [[API Package]]
 
 ## What is Pokemon Game
 In the world there are many things we want or need. In this world, the Pokemon World, the mission is to catch as many pokemon as possible. So Professor Boaz was sent to try and catch as many of them as he can.
