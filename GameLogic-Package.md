@@ -79,23 +79,53 @@ converts game to size to fit new panel size
 * __Pokemon___
     * __getType()__\
 converts text in JSON format to Graph and returns it
-    * __getType()__\
-converts text in JSON format to Graph and returns it
-    * __getType()__\
-converts text in JSON format to Graph and returns it
-    * __getType()__\
-converts text in JSON format to Graph and returns it
-    * __getType()__\
-converts text in JSON format to Graph and returns it
-    * __getType()__\
-converts text in JSON format to Graph and returns it
-    * __Json2Graph(String json)__\
-converts text in JSON format to Graph and returns it
-    * __Graph2Json(directed_weighted_graph graph)__\
-converts graph to JSON format and returns it
+    * __setType(int _type)__\
+sets the pokemon type
+    * __getEdge()__\
+gets current edge
+    * __setEdge(edge_data _edge)__\
+sets the current edge
+    * __getLocation()__\
+return current location
+    * __setLocation(geo_location _pos)__\
+updates current location
  
-* __Tarjan__
-    * __getSccNodes()__\
-returns a list of list, that contains all of the scc in a certain graph
-    * __init(directed_weighted_graph g)__\
-returns if the true if the **entire** graph is scc
+* __PokemonTrainer__
+    * __getPathToPokemon()__\
+returns list of nodes the trainer needs to go through
+    * __getNextPoke()__\
+return the next pokemon the trainer needs to eat
+    * __setNextPoke(Pokemon nextPoke)__\
+sets the next pokemon the trainer needs to eat
+    * __setPathToPokemon(List<node_data> pathToPokemon)__\
+sets the new path the trainer needs to follow
+    * __update(String json)__\
+     updates all of the data of the trainer from JSON format string
+    * __getID()__\
+return trainers id
+    * __setID(int ID)__\
+sets trainers id
+    * __get_curr_node()__\
+return current node trainer is on
+    * __set_curr_node(int _curr_node)__\
+sets new node trainer is on
+    * __set_speed(double _speed)__\
+sets the trainer current travel speed
+    * __get_money()__\
+return the total value of pokemons the trainer collected
+    * __set_money(double _value)__\
+sets new total value of pokemons the trainer collected
+    * __set_next_node(int _next_node)__\
+sets next node to visit
+        * __getLocation()__\
+return returns trainer current location
+    * __setLocation(geo_location _pos)__\
+sets trainer new location
+       * __get_dest()__\
+returns trainer destination
+    * __getEndNodeId()__\
+the last node trainer needs to go to
+    * __get_curr_edge()__\
+returns current edge trainer is on
+    * __set_curr_edge(edge_data _curr_edge)__\
+sets a new edge the agent is on
