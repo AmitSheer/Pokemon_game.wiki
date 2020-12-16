@@ -49,14 +49,30 @@ sets a new set of pokemons
 sets a new set of pokemons
     * __getAlgo()__\
 returns current algo used
-    * __getAlgo()__\
-returns current algo used
-    * __getAlgo()__\
-returns current algo used
-    * __getAlgo()__\
-returns current algo used
-    * __getAlgo()__\
-returns current algo used
+    * __setAlgo(dw_graph_algorithms _algo)__\
+sets a new algo to use
+    * __getTrainers()__\
+returns trainers
+    * __getTrainer(int id)__\
+returns a specific trainer with given id
+    * __setTrainers(List<PokemonTrainer> trainers)__\
+sets new trainers
+    * __getGraph()__\
+return current graph used
+    * __setGraph(directed_weighted_graph _graph)__\
+sets graph to be used
+    * __getGameStatus()__\
+returns current game status
+    * __setGameStatus()__\
+sets a new game status
+    * __updateEdge(Pokemon fr, directed_weighted_graph g)__\
+find and updates edge for a pokemon
+    * __json2Pokemons(String fs, directed_weighted_graph graph)__\
+converts JSON string of pokemons to a Pokemon Object
+    * __getTrainers(String aa, directed_weighted_graph gg)__\
+converts a JSON and updates the current trainers held in GameManager
+    * __w2f(directed_weighted_graph g, Range2D frame)__\
+converts game to size to fit new panel size
     *  __toString()__\
     return the node in string form
 
