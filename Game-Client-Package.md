@@ -8,5 +8,5 @@ contains all of the relevant classes for running the game client
 holds all classes used for the GUI
 * util\
 holds classes used for the game mechanics
-* [[Game Logic Package]]\
+* [[GameLogic Package]]\
 holds the games Play mechanics
