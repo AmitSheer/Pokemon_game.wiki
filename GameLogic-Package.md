@@ -76,8 +76,18 @@ converts game to size to fit new panel size
     *  __toString()__\
     return the node in string form
 
-* __GraphParser__
-    * __Json2Graph(JsonReader reader)__\
+* __Pokemon___
+    * __getType()__\
+converts text in JSON format to Graph and returns it
+    * __getType()__\
+converts text in JSON format to Graph and returns it
+    * __getType()__\
+converts text in JSON format to Graph and returns it
+    * __getType()__\
+converts text in JSON format to Graph and returns it
+    * __getType()__\
+converts text in JSON format to Graph and returns it
+    * __getType()__\
 converts text in JSON format to Graph and returns it
     * __Json2Graph(String json)__\
 converts text in JSON format to Graph and returns it
