@@ -34,15 +34,29 @@ sets current graph tag
     *  __toString()__\
     return the node in string form
 
-* __GeoLocation__
-    * __x()__\
-returns the x coordinates 
-    * __y()__\
-returns the y coordinates
-    * __z()__\
-returns the z coordinates
-    * __distance(geo_location g)__\
-calculates the distance between two points
+* __GameManager__
+    * __getTime()__\
+returns time until game ends 
+    * __setTime(Date time)__\
+sets time until game ends
+    * __updateTrainerPath(List<node_data> pathToPokemon, int trainerId)__\
+updates the path a trainer needs to follow to catch a pokemon
+    * __getPokemons()__\
+returns a list of all pokemons
+    * __setPokemons(HashSet<Pokemon> pokemons)__\
+sets a new set of pokemons
+    * __setPokemons(String pokemons)__\
+sets a new set of pokemons
+    * __getAlgo()__\
+returns current algo used
+    * __getAlgo()__\
+returns current algo used
+    * __getAlgo()__\
+returns current algo used
+    * __getAlgo()__\
+returns current algo used
+    * __getAlgo()__\
+returns current algo used
     *  __toString()__\
     return the node in string form
 
