@@ -42,7 +42,7 @@ converts game to size to fit new panel size
     Holds all of the data relevant to the Pokemon, location, value and current edge. \
 Plus implemented a getter and setter for each field.
  
-* __PokemonTrainer__
+* __PokemonTrainer__\
 Implemented a getter and setter for each field.
     * __update(String json)__\
      updates all of the data of the trainer from JSON format string
