@@ -1,5 +1,5 @@
 # API
-To work with the project you need to:\
+To work with the project you need to:
 1. create an instance of the graph itself: `DWGraph_DS graph = new DWGraph_DS()`
 2. create an new node instance: `NodeData node = new NodeData({KEY})`
 3. add nodes to the graph by giving the function a specific key: `graph.addNode(key)`, add as many as you need.
