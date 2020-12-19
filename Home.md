@@ -12,3 +12,6 @@ The world is a bad and big, and in order to catch as any of them as he can Profe
 
 ## The Solution
 Implementing a path finding algorithms, Tarjan and Dijkstra, in order to find the shortest path to a Pokemon. We use the algorithm in order to find the shortest path to the pokemon and give the one of Profesor Boaz clones the correct and shortest path to that pokemon.
+
+# __Scores__
+![scenario](https://user-images.githubusercontent.com/26150015/102697290-78ad6580-423d-11eb-8ab9-e62bba7943bd.PNG)
