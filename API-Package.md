@@ -12,7 +12,7 @@ To work with the project you need to:\
     * `algo.shortestPathDist(src,dest)` to find how many nodes are between the src node to the dest node
 
 ## Structure
-![Package gameClient](https://user-images.githubusercontent.com/26150015/102694793-f5cfdf00-422b-11eb-89ca-e0096d884073.png)
+![Package api](https://user-images.githubusercontent.com/26150015/102694866-6e36a000-422c-11eb-92e0-8c0d1d1119b7.png)
 ## Classes
 * __DWGraph_Algo__\
     Responsible for running the algorithm on specific graph
