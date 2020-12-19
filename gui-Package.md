@@ -23,5 +23,5 @@ starts game with scenario and id, and tells it if the frame will close after you
     * __update(GameManager gm)__\
 updates game data holder/manager
 
-* __GameInputPanel__
+* __GameInputPanel__\
 Reads the data from the user input data
