@@ -25,6 +25,7 @@ checks if the process of the game is running
 stops the game run and the thread that runs it
 
 * __GameManager__
+Plus implemented a getter and setter for each field.
     * __updateTrainerPath(List<node_data> pathToPokemon, int trainerId)__\
 updates the path a trainer needs to follow to catch a pokemon
     * __updateEdge(Pokemon fr, directed_weighted_graph g)__\
@@ -38,9 +39,11 @@ converts game to size to fit new panel size
 
 
 * __Pokemon___\
-    Holds all of the data relevant to the Pokemon, location, value and current edge.
+    Holds all of the data relevant to the Pokemon, location, value and current edge. \
+Plus implemented a getter and setter for each field.
  
 * __PokemonTrainer__
+Implemented a getter and setter for each field.
     * __update(String json)__\
      updates all of the data of the trainer from JSON format string
 
