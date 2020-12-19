@@ -1,8 +1,6 @@
 # GameClient Package
 contains all of the relevant classes for running the game client
 
-##Usage
-
 ## Inner Packages
 * [[gui Package]]\
 holds all classes used for the GUI
