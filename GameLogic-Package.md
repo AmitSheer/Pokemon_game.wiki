@@ -1,6 +1,9 @@
 # GameLogic Package
 Holds classes that communicate with the server and control the game flow.
 
+## Structure
+![Package gameClient](https://user-images.githubusercontent.com/26150015/102694793-f5cfdf00-422b-11eb-89ca-e0096d884073.png)
+
 ## GameLogic Package Classes
  * Game\
 control games flow, communicates with the server and updates relevant classes with data from server
