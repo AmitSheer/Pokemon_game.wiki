@@ -37,7 +37,7 @@ converts a JSON and updates the current trainers held in GameManager
 converts game to size to fit new panel size
 
 
-* __Pokemon___
+* __Pokemon___\
     Holds all of the data relevant to the Pokemon, location, value and current edge.
  
 * __PokemonTrainer__
