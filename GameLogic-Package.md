@@ -1,4 +1,3 @@
-# GameLogic Package
 Holds classes that communicate with the server and control the game flow.
 
 ## Structure
