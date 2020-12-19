@@ -1,7 +1,7 @@
 Holds classes that communicate with the server and control the game flow.
 
 ## Structure
-![Package gameClient](https://user-images.githubusercontent.com/26150015/102694793-f5cfdf00-422b-11eb-89ca-e0096d884073.png)
+![Package GameLogic](https://user-images.githubusercontent.com/26150015/102695099-ee113a00-422d-11eb-8cf0-3d5e387cebeb.png)
 
 ## GameLogic Package Classes
  * Game\
