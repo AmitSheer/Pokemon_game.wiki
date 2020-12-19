@@ -10,6 +10,9 @@ To work with the project you need to:\
     * `algo.isConnected()` to check if the graph you created all nodes connect
     * `algo.shortestPath(src,dest)` to find all the nodes between the src node to the dest node
     * `algo.shortestPathDist(src,dest)` to find how many nodes are between the src node to the dest node
+
+## Structure
+![Package gameClient](https://user-images.githubusercontent.com/26150015/102694793-f5cfdf00-422b-11eb-89ca-e0096d884073.png)
 ## Classes
 * __DWGraph_Algo__\
     Responsible for running the algorithm on specific graph
