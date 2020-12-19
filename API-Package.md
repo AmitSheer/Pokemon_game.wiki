@@ -13,6 +13,7 @@ To work with the project you need to:\
 
 ## Structure
 ![Package api](https://user-images.githubusercontent.com/26150015/102694866-6e36a000-422c-11eb-92e0-8c0d1d1119b7.png)
+
 ## Classes
 * __DWGraph_Algo__\
     Responsible for running the algorithm on specific graph
